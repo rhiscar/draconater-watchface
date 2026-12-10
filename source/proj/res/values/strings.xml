@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Draconater</string>
+  <string name="cfg_city">Fuso horário secundário</string>
+  <string name="slot_phone">Bateria do telemóvel</string>
+  <string name="cfg_theme">Cores</string>
+  <string name="theme_arcana">Noite Arcana</string>
+  <string name="theme_abyss">Abismo</string>
+  <string name="theme_fire">Fogo</string>
+  <string name="theme_emerald">Esmeralda</string>
+  <string name="theme_blood">Sangue</string>
+  <string name="theme_frost">Gelo</string>
+  <string name="city_sao_paulo">São Paulo</string>
+  <string name="city_london">Londres</string>
+  <string name="city_paris">Paris</string>
+  <string name="city_new_york">Nova Iorque</string>
+  <string name="city_los_angeles">Los Angeles</string>
+  <string name="city_tokyo">Tóquio</string>
+  <string name="city_dubai">Dubai</string>
+  <string name="city_sydney">Sydney</string>
+</resources>

@@ -1,0 +1,12 @@
+source/build/
+source/assets/
+tools/platform-tools/
+tools/platform-tools.zip
+tools/*.txt
+__pycache__/
+# personal / secret
+source/local.env
+*.jks
+*.keystore
+*.apk
+*.idsig
